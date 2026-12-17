@@ -5,7 +5,7 @@ M516 Business Project in Big Data & AI: end-to-end ML pipeline (EDA → cleaning
 **Problem:** regression. Estimate hourly CO concentration (`CO(GT)`, mg/m³) from five cheap metal-oxide sensors plus temperature/humidity, so that an inexpensive sensor box could stand in for a reference analyser.
 
 **Dataset:** UCI *Air Quality* (De Vito et al., 2008), 9,357 hourly rows, Mar 2004 – Apr 2005, CC BY 4.0.
-https://archive.ics.uci.edu/dataset/360/air-quality
+https://www.kaggle.com/code/berkertopuz/uci-air-quality-eda/input
 The pipeline downloads it automatically if `data/raw/AirQualityUCI.csv` is missing (`src/data_prep.py::download_data`).
 
 ## Results (test set, mid-Feb → Apr 2005, used once)
@@ -28,7 +28,7 @@ run_pipeline.py    runs everything end to end without notebooks
 ```
 
 ## Run it
-**Google Colab:** push this repo to GitHub, set `REPO_URL` in the first code cell of each notebook, then open the notebooks and use *Runtime → Restart and run all*. (Badge: `https://colab.research.google.com/github/<you>/air-quality-pipeline/blob/main/notebooks/01_eda.ipynb`)
+**Google Colab:** push this repo to GitHub, then open the notebooks and use *Runtime → Restart and run all*. (Badge: `https://colab.research.google.com/github/<you>/air-quality-pipeline/blob/main/notebooks/01_eda.ipynb`)
 
 **Locally:**
 ```bash
