@@ -5,7 +5,7 @@ M516 Business Project in Big Data & AI: end-to-end ML pipeline (EDA → cleaning
 **Problem:** regression. Estimate hourly CO concentration (`CO(GT)`, mg/m³) from five cheap metal-oxide sensors plus temperature/humidity, so that an inexpensive sensor box could stand in for a reference analyser.
 
 **Dataset:** UCI *Air Quality* (De Vito et al., 2008), 9,357 hourly rows, Mar 2004 – Apr 2005, CC BY 4.0.
-https://archive.ics.uci.edu/dataset/360/air+quality
+https://www.kaggle.com/code/berkertopuz/uci-air-quality-eda/input
 The pipeline downloads it automatically if `data/raw/AirQualityUCI.csv` is missing (`src/data_prep.py::download_data`).
 
 ## Results (test set, mid-Feb → Apr 2005, used once)
